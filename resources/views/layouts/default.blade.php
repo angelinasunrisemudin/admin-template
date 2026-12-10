@@ -1,7 +1,7 @@
 <x-app>
-    <x-slot:title>{{ $tittle }}</x-slot:title>
+    <x-slot:title>{{ $title }}</x-slot:title>
 
-    <div class="dash-card fw-bold">{{ $tittle }}</div>
+    <div class="dash-card fw-bold">{{ $title }}</div>
 
     @push('modals')
     @endpush
